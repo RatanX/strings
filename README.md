@@ -1,5 +1,5 @@
 # strings
-<h1>🔹 Basic Level</h1>
+<h1>🔹 Basic & Medium Level</h1>
 
 ----------------------------------------------------------------------------------------------
 <h2> 1. What is a string in JavaScript?</h2>
@@ -89,11 +89,55 @@ Ans: ex HELLO - OLLEH
         console.log(string.split('').reverse().join(''))
 
 ====================================================================================================
-<h2>7. How to reverse a string in JavaScript? </h2>
+<h2>8. How do you extract a substring from a string </h2>
+Ans: by slice(firstIndex,lastIndex) and substring(firstIndex,lastIndex)
+
+      let string = 'hellow world'
+      let substringworld= string.slice(7)  //or (7,12)
+
+
+====================================================================================================
+<h2>9. a. How do you split a string into an array?
+       b. How do you join an array into a string?</h2>
 Ans:
 
+   -----> Covert String to array           -BY split() 
 
+    let string = 'HELLO'
+    let array = string.split()
+    console.log(array)                  //--------['HELLO']
 
+      let array2 = string.split('')
+    console.log(array2)                  //------['H','E','L','L','O']
 
+-----> Covert Array to string          -BY join()
+
+         let array = ['H','E','L','L','O']
+    let string = array.join()
+    console.log(string)                  //---------'H,E,L,L,O'
+
+      let array2 = string.split('')
+    console.log(array2)                 //--------'HELLO'
+
+====================================================================================================
+<h2>10. How to count the occurrences of a character in a string?</h2>
+Ans: like 'APPLE', count P.
+
+split take value is remove it from string cut into parts and 
+put in array like 'abcde' = split('c') = ['ab','de'],
+                  'abcde' = split('') = ['a','b','d','e']
+
+        let str ='APPLE'
+     let checkP ='L'
+    let counted= console.log(str.split(checkP)) 
+    // ['APP','E']  cut the L and split into two part
+
+    let result = str.split(checkP).length-1
+    console.log(result)   //1    use case- voting system using concating(+) to add vote in string then use this to count
+
+====================================================================================================
+<h2>11..OTHERS</h2>
+
+Q. trim string(trim spaces) FROM string  --  >string.trim(), string.trimend(), string.trimstart()
 
     
